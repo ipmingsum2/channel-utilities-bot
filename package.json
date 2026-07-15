@@ -1,0 +1,18 @@
+{
+  "name": "channel-utilities-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A prefix-command Discord bot for locking, hiding, renaming, deleting, and nuking channels.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/command-utils.js && node --check src/permission-state.js && node --check src/state-store.js && node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.5",
+    "dotenv": "^17.2.3"
+  }
+}

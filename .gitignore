@@ -1,0 +1,6 @@
+node_modules/
+.npm-cache/
+.env
+data/*.json
+data/*.tmp
+npm-debug.log*
